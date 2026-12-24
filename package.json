@@ -17,6 +17,7 @@
   "devDependencies": {
     "@babel/core": "^7.29.21",
     "@rolldown/plugin-babel": "^0.3.2",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/babel__core": "^7.20.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",

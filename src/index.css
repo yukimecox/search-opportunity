@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+@theme {
+  --color-main-bg: #d6d6d6;
+}
+
+.centre { @apply flex justify-center items-center; }
