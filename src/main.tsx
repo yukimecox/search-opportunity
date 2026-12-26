@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 import { BrowserRouter } from 'react-router-dom';
-import LoadingSkeleton from './Components/LoadingSkeleton/LoadingSkeleton.tsx';
+import LoadingSkeleton from './Components/Skeletons/LoadingSkeleton/LoadingSkeleton.tsx';
 import { QueryClientProvider, QueryClient } from '@tanstack/react-query';
 
 const queryClient = new QueryClient();

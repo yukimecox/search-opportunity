@@ -3,8 +3,8 @@ import SearchQuery from "../Components/SearchQuery";
 import SearchResults from "../Components/SearchResults";
 import SearchTopText from "../Components/SearchTopText";
 import usePagesQuery from "../Services/usePagesQuery";
-import useDebounce from "../Services/useDebounce";
-import SearchError from "../Components/ErrorSkeleton/SearchError";
+import useDebounce from "../Hooks/useDebounce";
+import SearchError from "../Components/Skeletons/ErrorSkeleton/SearchError";
 
 function Home() {
   const [query, setQuery] = useState("");

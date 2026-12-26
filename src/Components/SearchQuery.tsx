@@ -1,3 +1,5 @@
+import { AiOutlineLoading } from "react-icons/ai";
+
 type SearchQueryProps = {
   value: string;
   onChange: (value: string) => void;
@@ -19,7 +21,9 @@ const SearchQuery = ({ value, onChange, isLoading, isOpen }: SearchQueryProps) =
         className="text-xl flex-1 focus:outline-none focus:ring-0"
       />
       {isLoading && (
-        <span className="inline-block" aria-label="Searching">🌀</span>
+        <span className="inline-block animate-spin" aria-label="Searching">
+          <AiOutlineLoading />
+        </span>
       )}
     </section>
   );

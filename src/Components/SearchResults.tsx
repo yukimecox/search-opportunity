@@ -1,4 +1,5 @@
 import type { PageResult } from "../types/search";
+import { BsBoxArrowUpRight } from "react-icons/bs";
 
 const SearchResults = ({ results }: {results: PageResult[]}) => {
   return (
@@ -9,7 +10,9 @@ const SearchResults = ({ results }: {results: PageResult[]}) => {
           className="flex justify-between items-center px-3 py-1 rounded-md hover:bg-search-bar-bg-hl"
         >
           <a href={result.url} target="_blank" rel="noopener noreferrer">{result.title}</a>
-          <span>↗️</span>
+          <span>
+            <BsBoxArrowUpRight />
+          </span>
         </li>
       ))}
     </ul>

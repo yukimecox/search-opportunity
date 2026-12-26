@@ -1,4 +1,6 @@
 import { useRandomPage } from "../Services/useRandomPage";
+import RandomPageError from "./Skeletons/ErrorSkeleton/RandomPageError";
+import RandomPageLoading from "./Skeletons/LoadingSkeleton/RandomPageLoading";
 
 const SearchTopText = () => {
   const {
@@ -10,9 +12,9 @@ const SearchTopText = () => {
     <section className="text-4xl font-bold mb-2">
       <span>Might you be interested in </span>
       {isPending? (
-        <span>waiting for something to load...</span>
+        <RandomPageLoading />
       ) : (isError || !result)? (
-        <span>a page that has failed</span>
+        <RandomPageError />
       ) : (
         <a href={result.url} target="_blank" rel="noopener noreferrer">
           {result.title}
