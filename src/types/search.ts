@@ -15,3 +15,15 @@ export type PageResult = {
   title: string;
   url: string;
 };
+
+export const RandomApiResponseSchema = z.object({
+  query: z.object({
+    random: z.array(z.object({ title: z.string() })),
+  }),
+});
+export type RandomApiResponse = z.infer<typeof RandomApiResponseSchema>;
+export const RandomPageSchema = z.object({
+  title: z.string(),
+  url: z.string()
+});
+export type RandomPage = z.infer<typeof RandomPageSchema>;
