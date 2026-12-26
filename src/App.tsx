@@ -1,7 +1,7 @@
 import { lazy } from "react";
 import { Route, Routes } from "react-router-dom";
 
-const Home = lazy(() => import("./pages/Home"));
+const Home = lazy(() => import("./Pages/Home"));
 
 function App() {
   return (

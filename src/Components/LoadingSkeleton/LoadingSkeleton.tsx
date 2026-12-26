@@ -1,6 +1,6 @@
 function LoadingSkeleton() {
   return (
-    <span>Loading...</span>
+    <section className="bg-main-bg min-h-screen">Loading...</section>
   );
 };
 

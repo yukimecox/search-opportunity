@@ -2,6 +2,9 @@
 
 @theme {
   --color-main-bg: #d6d6d6;
+  --color-search-bar-bg: #ffffff;
+  --color-search-bar-bg-hl: hsl(from #ffffff h s calc(l - 5));
 }
 
 .centre { @apply flex justify-center items-center; }
+.search-absolute { @apply absolute left-0 right-0 top-full z-10; }
